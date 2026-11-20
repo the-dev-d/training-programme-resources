@@ -1,0 +1,11 @@
+01_ollama_chat
+02_chat_harness
+03_llm_guardrail
+04_web_search
+05_multi_tool_agent
+simple
+Dockerfile
+compose.yaml
+*.sh
+README.md
+commands.txt
