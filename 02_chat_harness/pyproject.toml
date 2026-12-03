@@ -1,0 +1,13 @@
+[project]
+name = "02-chat-harness"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.0",
+    "langchain-google-genai>=4.5.2",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.2.22",
+    "python-dotenv>=1.2.4",
+]

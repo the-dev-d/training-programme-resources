@@ -1,0 +1,12 @@
+[project]
+name = "00-native-sdks"
+version = "0.1.0"
+description = "Same chat, three native SDKs: Gemini, OpenAI, Claude"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=2.16.0",
+    "google-genai>=3.6.1",
+    "openai>=3.62.2",
+    "python-dotenv>=1.2.4",
+]
