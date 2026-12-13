@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "Maria Lopez",
+      "type": "Person"
+    },
+    {
+      "name": "Elmswood",
+      "type": "Place"
+    },
+    {
+      "name": "Tom Brennan",
+      "type": "Person"
+    },
+    {
+      "name": "Elmswood Farmers Market",
+      "type": "Organization"
+    },
+    {
+      "name": "Priya Shah",
+      "type": "Person"
+    },
+    {
+      "name": "Northern Beekeepers Association",
+      "type": "Organization"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Maria Lopez",
+      "relation": "LIVES_IN",
+      "target": "Elmswood"
+    },
+    {
+      "source": "Maria Lopez",
+      "relation": "HAS_NEIGHBOR",
+      "target": "Tom Brennan"
+    },
+    {
+      "source": "Maria Lopez",
+      "relation": "SELLS_HONEY_AT",
+      "target": "Elmswood Farmers Market"
+    },
+    {
+      "source": "Priya Shah",
+      "relation": "RUNS",
+      "target": "Elmswood Farmers Market"
+    },
+    {
+      "source": "Priya Shah",
+      "relation": "FRIEND_OF",
+      "target": "Maria Lopez"
+    },
+    {
+      "source": "Maria Lopez",
+      "relation": "JOINED",
+      "target": "Northern Beekeepers Association"
+    }
+  ]
+}

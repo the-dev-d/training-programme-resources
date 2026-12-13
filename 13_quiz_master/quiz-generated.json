@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "question": "Which of the following is used to define a function in Python?",
+      "options": [
+        "function",
+        "def",
+        "define",
+        "fun"
+      ],
+      "correct_answer": 2
+    },
+    {
+      "question": "Which symbol is used for single-line comments in Python?",
+      "options": [
+        "//",
+        "/*",
+        "#",
+        "!--"
+      ],
+      "correct_answer": 3
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: sans-serif; background: #111; color: #eee; text-align: center; padding-top: 20vh">
+  <h2 id="status">Click to play the last audio</h2>
+  <button id="play" style="font-size: 1.5em; padding: 0.5em 1.5em">▶ Play</button>
+
+  <script>
+    const status = document.getElementById("status");
+    const audio = new Audio();
+
+    document.getElementById("play").onclick = () => {
+      // "?t=..." makes the URL new every click, so the browser
+      // fetches the latest file instead of a cached old one.
+      audio.src = "/audio?t=" + Date.now();
+      audio.play()
+        .then(() => status.textContent = "Playing...")
+        .catch(() => status.textContent = "No audio yet (last_played.mp3 not found)");
+    };
+
+    audio.onended = () => status.textContent = "Done. Click to play again";
+  </script>
+</body>
+</html>
